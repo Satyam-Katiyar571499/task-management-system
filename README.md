@@ -58,6 +58,20 @@ http://127.0.0.1:8000/
 
 - This repo is currently uploaded to GitHub at `https://github.com/Satyam-Katiyar571499/task-management-system`.
 - For a live deployment, use a Django-capable host such as Render, Railway, or Heroku.
+- This project now includes `requirements.txt`, `Procfile`, and `runtime.txt` for deployment support.
+
+## Deploy on Vercel
+
+Vercel is not optimized for Django apps, but you can still try it with a custom deployment configuration. If Vercel does not work, use Render or Railway instead.
+
+### Recommended Vercel settings
+
+- Framework Preset: `Other`
+- Install Command: `pip install -r requirements.txt`
+- Build Command: `python manage.py migrate`
+- Output Directory: leave blank
+
+> If Vercel fails, deploy on Render or Railway using the same repo and `Procfile`.
 
 ## Add to GitHub
 
